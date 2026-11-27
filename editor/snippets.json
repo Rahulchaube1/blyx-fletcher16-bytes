@@ -1,0 +1,12 @@
+{
+  "fletcher16_bytes": {
+    "prefix": "fletcher16_bytes",
+    "body": "fletcher16_bytes(${1:bytes})",
+    "description": "Fletcher16 Bytes \u00b7 Compute Fletcher-16 on byte values modulo 255. Invalid byte input returns minus one."
+  },
+  "Import fletcher16_bytes": {
+    "prefix": "use_fletcher16_bytes",
+    "body": "use vendor::fletcher16_bytes::fletcher16_bytes;",
+    "description": "Import the installed Fletcher16 Bytes module"
+  }
+}

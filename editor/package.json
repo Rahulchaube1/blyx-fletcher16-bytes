@@ -1,0 +1,28 @@
+{
+  "name": "blyx-fletcher16-bytes",
+  "displayName": "Fletcher16 Bytes for Blyx",
+  "publisher": "RahulChaube",
+  "version": "0.1.1",
+  "description": "Compute Fletcher-16 on byte values modulo 255. Invalid byte input returns minus one.",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Snippets"
+  ],
+  "icon": "icon.png",
+  "homepage": "https://nest.blyx-lang.space/packages/fletcher16_bytes.html",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Rahulchaube1/blyx-fletcher16-bytes.git"
+  },
+  "contributes": {
+    "snippets": [
+      {
+        "language": "blyx",
+        "path": "./snippets.json"
+      }
+    ]
+  }
+}
