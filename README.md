@@ -6,6 +6,9 @@ Compute Fletcher-16 on byte values modulo 255. Invalid byte input returns minus 
 
 Data integrity, identifiers and formats · library · 0.1.1
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-fletcher16-bytes](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-fletcher16-bytes.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-fletcher16-bytes)
+
 ## Function
 
 ```blyx
